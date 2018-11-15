@@ -1,5 +1,5 @@
 通过logstash-jdbc插件可以实现定时同步db数据库的数据到es中。方法如下：
-1. elk部署步骤请参考
+1. elk部署步骤请参考[ELK日志平台部署步骤](https://github.com/yuanchangjin/it/wiki/ELK%E6%97%A5%E5%BF%97%E5%B9%B3%E5%8F%B0%E9%83%A8%E7%BD%B2%E6%AD%A5%E9%AA%A4)
 2. 安装logstash-jdbc插件
 3. 配置jdbc.conf
 
