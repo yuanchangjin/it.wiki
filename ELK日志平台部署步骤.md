@@ -1,8 +1,7 @@
 # ELK日志平台部署步骤
 
 ## 架构简介
-      ![image](https://user-images.githubusercontent.com/31587251/48536890-d34f9700-e8ea-11e8-8ef6-142fc7f13f2f.png)
-
+  ![架构图](https://user-images.githubusercontent.com/31587251/48536890-d34f9700-e8ea-11e8-8ef6-142fc7f13f2f.png)
 ## 1. 配置rabbitMQ
 ### 创建日志单独的exchange,Queues 
 
