@@ -239,6 +239,6 @@ sudo systemctl enable kibana.service
 ```
 ## 6. 注意事项
 - elk启动失败可以分别查看对应的日志进行排查问题
-- 同时以上的elk安装部署脚本也可以通过ansible脚本进行安装配置。目前我这边是让杨杰提供的支持，后期可以自己提供ansible脚本，这样更方便。
+- 同时以上的elk安装部署脚本也可以通过ansible脚本进行安装配置。
 
 
