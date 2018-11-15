@@ -2,10 +2,10 @@ ORC(Optical Character Recognition,光学字符识别)即通过扫描等光学输
 
 1. centos7安装tesseract
 
-yum-config-manager --add-repo https://download.opensuse.org/repositories/home:/Alexander_Pozdnyakov/ScientificLinux_7/
-yum update
-yum install tesseract 
-yum install tesseract-langpack-deu
+   yum-config-manager --add-repo https://download.opensuse.org/repositories/home:/Alexander_Pozdnyakov/ScientificLinux_7/
+   yum update
+   yum install tesseract 
+   yum install tesseract-langpack-deu
 
 2. 运行tesseract
    tesseract 1.png text
